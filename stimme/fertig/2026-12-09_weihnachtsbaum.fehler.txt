@@ -1,0 +1,2 @@
+{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"c1513f9d6aa50db0a6ecc71080e8a771"}}
+HTTP 401
